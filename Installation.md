@@ -1,1 +1,1 @@
-Download from here.
+1. Download the [.ZIP file](/NetworkAndSoftware/JMVW/archive/master.zip).
